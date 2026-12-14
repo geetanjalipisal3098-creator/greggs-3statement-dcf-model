@@ -60,9 +60,6 @@ Annual Reports/
   Greggs_FY2023_Extraction_Template.xlsx
   Greggs_FY2024_Extraction_Template.xlsx
   Greggs_FY2025_Extraction_and_Master_Forecast_Model.xlsx
-  2023.pdf
-  2024.pdf
-  2025.pdf
 images/
   executive_summary.png
   3statement_model.png
