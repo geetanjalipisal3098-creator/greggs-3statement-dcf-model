@@ -29,17 +29,17 @@ The model is designed to answer three commercial questions:
 ## Model Snapshots
 
 ### 1. Executive Commercial and Valuation Summary
-![Executive Commercial and Valuation Summary](images/executive_summary.png)
+![Executive Commercial and Valuation Summary](images/executive%20summary.png)
 
 ### 2. Master 3-Statement Financial Model (FY2023A to FY2028E)
-![Master 3-Statement Financial Model](images/3statement_model.png)
+![Master 3-Statement Financial Model](images/3statement%20model.png)
 
 ### 3. Unlevered DCF Valuation and 2-Way Sensitivity Matrix
-![Unlevered DCF Valuation and Sensitivity Analysis](images/dcf_valuation_sensitivity.png)
+![Unlevered DCF Valuation and Sensitivity Analysis](images/dcf%20valuation%20sensitivity.png)
 
 ## Modeling Standards and Workbook Architecture
 
-The master workbook (`Final_Portfolio_Deliverables/Greggs_Master_3Statement_Valuation_Model_FINAL.xlsx`) is macro-free and follows FAST modeling conventions:
+The master workbook (`Final Portfolio Deliverables/Statement Valuation Model.xlsx`) is macro-free and follows FAST modeling conventions:
 - **Color Coding:** Blue font for hardcoded inputs, black font for same-sheet formulas, and green font for cross-sheet links.
 - **Reconciliation:** Automated Balance Sheet checks equal £0.0m across all historical and forecast periods.
 - **Tabs Included:**
@@ -53,17 +53,17 @@ The master workbook (`Final_Portfolio_Deliverables/Greggs_Master_3Statement_Valu
 ## Repository Structure
 
 ```text
-Final_Portfolio_Deliverables/
-  Greggs_1Page_Commercial_Executive_Memo.pdf
-  Greggs_Master_3Statement_Valuation_Model_FINAL.xlsx
+Final Portfolio Deliverables/
+  Commercial Executive Memo.pdf
+  Statement Valuation Model.xlsx
 Annual Reports/
-  Greggs_FY2023_Extraction_Template.xlsx
-  Greggs_FY2024_Extraction_Template.xlsx
-  Greggs_FY2025_Extraction_and_Master_Forecast_Model.xlsx
+  FY2023.xlsx
+  FY2024.xlsx
+  FY2025.xlsx
 images/
-  executive_summary.png
-  3statement_model.png
-  dcf_valuation_sensitivity.png
+  executive summary.png
+  3statement model.png
+  dcf valuation sensitivity.png
 .gitignore
 README.md
 ```
