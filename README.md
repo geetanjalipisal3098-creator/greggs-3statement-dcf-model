@@ -29,17 +29,17 @@ The model is designed to answer three commercial questions:
 ## Model Snapshots
 
 ### 1. Executive Commercial and Valuation Summary
-![Executive Commercial and Valuation Summary](images/01_executive_summary.png)
+![Executive Commercial and Valuation Summary](images/executive_summary.png)
 
 ### 2. Master 3-Statement Financial Model (FY2023A to FY2028E)
-![Master 3-Statement Financial Model](images/02_3statement_model.png)
+![Master 3-Statement Financial Model](images/3statement_model.png)
 
 ### 3. Unlevered DCF Valuation and 2-Way Sensitivity Matrix
-![Unlevered DCF Valuation and Sensitivity Analysis](images/03_dcf_valuation_sensitivity.png)
+![Unlevered DCF Valuation and Sensitivity Analysis](images/dcf_valuation_sensitivity.png)
 
 ## Modeling Standards and Workbook Architecture
 
-The master workbook (`03_Final_Portfolio_Deliverables/Greggs_Master_3Statement_Valuation_Model_FINAL.xlsx`) is macro-free and follows FAST modeling conventions:
+The master workbook (`Final_Portfolio_Deliverables/Greggs_Master_3Statement_Valuation_Model_FINAL.xlsx`) is macro-free and follows FAST modeling conventions:
 - **Color Coding:** Blue font for hardcoded inputs, black font for same-sheet formulas, and green font for cross-sheet links.
 - **Reconciliation:** Automated Balance Sheet checks equal £0.0m across all historical and forecast periods.
 - **Tabs Included:**
@@ -53,20 +53,20 @@ The master workbook (`03_Final_Portfolio_Deliverables/Greggs_Master_3Statement_V
 ## Repository Structure
 
 ```text
-03_Final_Portfolio_Deliverables/
+Final_Portfolio_Deliverables/
   Greggs_1Page_Commercial_Executive_Memo.pdf
   Greggs_Master_3Statement_Valuation_Model_FINAL.xlsx
 Annual Reports/
-  01_Greggs_FY2023_Extraction_Template.xlsx
-  02_Greggs_FY2024_Extraction_Template.xlsx
-  03_Greggs_FY2025_Extraction_and_Master_Forecast_Model.xlsx
+  Greggs_FY2023_Extraction_Template.xlsx
+  Greggs_FY2024_Extraction_Template.xlsx
+  Greggs_FY2025_Extraction_and_Master_Forecast_Model.xlsx
   2023.pdf
   2024.pdf
   2025.pdf
 images/
-  01_executive_summary.png
-  02_3statement_model.png
-  03_dcf_valuation_sensitivity.png
+  executive_summary.png
+  3statement_model.png
+  dcf_valuation_sensitivity.png
 .gitignore
 README.md
 ```
